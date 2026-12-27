@@ -1,6 +1,7 @@
-streamlit
+streamlit>=1.50
 pandas
-scikit-learn
-xgboost
-joblib
 numpy
+scikit-learn==1.7.2
+xgboost==3.5.0
+joblib
+plotly
